@@ -31,6 +31,7 @@ const headerHTML = `
       <a href="/#excursies">Excursies</a>
       <a href="/gidsen">Gidsen</a>
       <a href="/reisverslagen">Reisverslagen</a>
+      <a href="/blog/nederland-verliest-drie-kwikstaarten">Satire</a>
       <a href="/#werkwijze">Werkwijze</a>
       <a href="/#over">Over ons</a>
     </nav>
