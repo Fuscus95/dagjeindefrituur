@@ -1,0 +1,12 @@
+name: Getty embed check
+on:
+  push:
+    branches: [codex/getty-embed-check]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch official oEmbed response
+        run: curl -fsSLG --max-time 20 https://embed.gettyimages.com/oembed --data-urlencode url=https://gty.im/71294919
