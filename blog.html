@@ -9,27 +9,47 @@
   <link rel="icon" href="/favicon.png">
   <link rel="stylesheet" href="/assets/css/style.css">
   <style>
-    .blog-content { max-width: 76ch; padding-block: 3rem 5rem; }
-    .blog-content h1, .blog-content h2 { margin-block: 1rem; }
-    .blog-content p { line-height: 1.7; }
-    .blog-content figure { margin: 1.5rem 0; padding: 1rem; border-inline-start: 4px solid #c45b25; background: #fff3e7; color: #24211e; }
-    .blog-content figcaption { margin-top: .65rem; }
-    .blog-content iframe { display: block; max-width: 100%; }
-    .blog-content a { text-decoration: underline; }
+    .blog-content { padding-block: clamp(2rem, 5vw, 4rem) 5rem; }
+    .blog-content h1 { margin: 0 0 1.5rem; font-size: clamp(2.75rem, 6vw, 4.5rem); }
+    .blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); }
+    .blog-card { display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); color: inherit; text-decoration: none; box-shadow: 0 8px 22px rgb(34 44 31 / 8%); }
+    .blog-card:hover, .blog-card:focus-visible { border-color: var(--orange); }
+    .blog-card:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .blog-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #e8e4da; }
+    .blog-card-body { display: flex; flex: 1; flex-direction: column; gap: .75rem; padding: clamp(1rem, 2.5vw, 1.6rem); }
+    .blog-card h2 { margin: 0; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; }
+    .blog-card:hover h2 { text-decoration: underline; text-underline-offset: .15em; }
+    .blog-card p { margin: 0; line-height: 1.55; }
+    .blog-card-cta { margin-top: auto; font-weight: 700; }
+    @media (max-width: 660px) { .blog-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <div id="site-header"></div>
   <main id="main-content" class="container blog-content">
     <h1>Blog</h1>
-    <article>
-      <h2><a href="/blog/kleine-pijlstormvogel">Dagje in de Frituur eist schrapping Kleine Pijlstormvogel</a></h2>
-      <p>Min-zestigjarige vogelaars trekken naar Brussel. Het BRBC vergadert in onze satire verder vanuit de marinebasis van Zeebrugge.</p>
-    </article>
-    <article>
-      <h2><a href="/blog/nederland-verliest-drie-kwikstaarten">Nederland verliest drie kwikstaarten in blessuretijd</a></h2>
-      <p>De CSNA stopt en Dutch Birding stapt over op AviList. Op het Museumplein worden de dranghekken van 2010 alvast teruggezet.</p>
-    </article>
+    <div class="blog-grid">
+      <article>
+        <a class="blog-card" href="/blog/kleine-pijlstormvogel">
+          <img src="/assets/img/blog/kleine-pijlstormvogel.webp" alt="">
+          <div class="blog-card-body">
+            <h2>Dagje in de Frituur eist schrapping Kleine Pijlstormvogel</h2>
+            <p>Min-zestigjarige vogelaars trekken naar Brussel. Het BRBC vergadert in onze satire verder vanuit de marinebasis van Zeebrugge.</p>
+            <span class="blog-card-cta" aria-hidden="true">Lees het artikel →</span>
+          </div>
+        </a>
+      </article>
+      <article>
+        <a class="blog-card" href="/blog/nederland-verliest-drie-kwikstaarten">
+          <img src="/assets/img/blog/wk-2010-oranjesupporter.webp" alt="">
+          <div class="blog-card-body">
+            <h2>Nederland verliest drie kwikstaarten in blessuretijd</h2>
+            <p>De CSNA stopt en Dutch Birding stapt over op AviList. Op het Museumplein worden de dranghekken van 2010 alvast teruggezet.</p>
+            <span class="blog-card-cta" aria-hidden="true">Lees het artikel →</span>
+          </div>
+        </a>
+      </article>
+    </div>
   </main>
   <div id="site-footer"></div>
   <script src="/assets/js/components.js?v=blog-overzicht"></script>
