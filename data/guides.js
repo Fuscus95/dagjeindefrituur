@@ -7,8 +7,8 @@ window.GUIDES = [
     seo: { title: "Valeir | Gidsen | Dagje in de Frituur", description: "Maak kennis met Valeir, gids en brein achter Dagje in de Frituur. Globetrotter, trekteller, betere IT'er dan vogelaar en specialist in Gentse frituursnacks.", canonical: "https://dagjeindefrituur.be/gidsen/valeir" },
     intro: "Valeir is het brein achter deze website, wat meteen verklaart waarom de technische kwaliteit ervan aanzienlijk hoger ligt dan het ornithologische niveau van de auteur.",
     paragraphs: [
-      "Hoi! Ik ben Valeir, 31 jaar, geboren en getogen in Gent en tegenwoordig vooral actief op het raakvlak tussen vogelkijken, vliegtuigtickets boeken en dingen maken op een computer die niemand gevraagd heeft.",
-      "Ik werd grootgebracht aan de <strong>Oesterputbrug</strong>. Achteraf bekeken is het dan ook nauwelijks verrassend dat ik tijdens mijn jonge jaren besloot dat urenlang in bosjes staan turen misschien niet de enige mogelijke invulling van een weekend was. Er volgden dan ook enkele jaren waarin louche technoclubs een aanzienlijk groter deel van mijn habitat vormden dan wilgenstruwelen.",
+      "Hoi! Ik ben Valeir, 31 jaar en tegenwoordig vooral actief op het raakvlak tussen vogelkijken, vliegtuigtickets boeken en dingen maken op een computer die niemand gevraagd heeft.",
+      "Ik groeide op in het Meetjesland tussen maïsmonocultuur. Achteraf bekeken is het dan ook nauwelijks verrassend dat ik tijdens mijn jonge jaren besloot dat urenlang in bosjes staan turen misschien niet de enige mogelijke invulling van een weekend was. Er volgden dan ook enkele jaren waarin louche technoclubs een aanzienlijk groter deel van mijn habitat vormden dan wilgenstruwelen.",
       "Uiteindelijk bleek de ornithologie toch hardnekkiger dan de gemiddelde kater. Tegenwoordig sta ik graag te trektellen op <strong>de Fonteintjes</strong>, waar uren naar een lege horizon kijken plots als een volkomen rationele vrijetijdsbesteding wordt beschouwd.",
       "Bosjes doen kan ook, maar liefst met mate. Na ongeveer <strong>twee uur</strong> vind ik doorgaans dat alle struiken voldoende bekeken zijn en begint de aandacht langzaam te verschuiven naar belangrijkere vragen. Bijvoorbeeld waar de dichtstbijzijnde frituur ligt.",
       "Voor écht vogelen trek ik dan weer graag richting <strong>Wallifornia</strong>, waar bossen, valleien, rivieren en Waalse wegen samen een landschap vormen waarin je nog het gevoel kunt hebben dat je daadwerkelijk ergens naartoe bent gereden.",
@@ -19,7 +19,7 @@ window.GUIDES = [
       "Mijn favoriete Monster? Geen. <strong>Ik verkies Jupiler.</strong>",
       "Tot op de telpost, ergens in Wallifornia of aan de toog."
     ],
-    facts: [["Standplaats","Gent"],["Favoriete Monster","Geen — verkies Jupiler"],["Specialiteit","Gentse frituursnacks"],["Favoriete habitat","Fonteintjes & Wallifornia"],["Maximale bosjestolerantie","± 2 uur"],["Ornithologische opleiding","Grootgebracht aan de Oesterputbrug"],["Digitale functie","Brein achter deze site"],["Zelfverklaard niveau","Betere IT'er dan vogelaar"],["Stamfrituur","'t Kastaarke"],["Voormalige habitat","Louche technoclubs"]]
+    facts: [["Standplaats","Gent"],["Favoriete Monster","Geen — verkies Jupiler"],["Specialiteit","Gentse frituursnacks"],["Favoriete habitat","Fonteintjes & Wallifornia"],["Maximale bosjestolerantie","± 2 uur"],["Digitale functie","Brein achter deze site"],["Zelfverklaard niveau","Betere IT'er dan vogelaar"],["Stamfrituur","'t Kastaarke"],["Voormalige habitat","Louche technoclubs"]]
   },
   {
     id: "de-walter", slug: "de-walter", href: "/gidsen/de-walter",
