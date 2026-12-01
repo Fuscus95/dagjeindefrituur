@@ -13,15 +13,15 @@
     .blog-content h1 { margin: 0 0 1.5rem; font-size: clamp(2.75rem, 6vw, 4.5rem); }
     .blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); }
     .blog-grid > article { display: flex; flex-direction: column; }
-    .blog-photo-credit { margin: .45rem .25rem 0; font-size: .8rem; color: var(--muted); }
-    .blog-photo-credit a { text-decoration: underline; }
+    .blog-card-embed { display: grid; justify-items: center; padding: .5rem; background: #e8e4da; }
+    .blog-card-embed iframe { max-width: 100%; }
     .blog-card { display: flex; flex-direction: column; flex: 1; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); color: inherit; text-decoration: none; box-shadow: 0 8px 22px rgb(34 44 31 / 8%); }
     .blog-card:hover, .blog-card:focus-visible { border-color: var(--orange); }
     .blog-card:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     .blog-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #e8e4da; }
     .blog-card-body { display: flex; flex: 1; flex-direction: column; gap: .75rem; padding: clamp(1rem, 2.5vw, 1.6rem); }
     .blog-card h2 { margin: 0; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; }
-    .blog-card:hover h2 { text-decoration: underline; text-underline-offset: .15em; }
+    .blog-card:hover h2, .blog-card h2 a:focus-visible { text-decoration: underline; text-underline-offset: .15em; }
     .blog-card p { margin: 0; line-height: 1.55; }
     .blog-card-cta { margin-top: auto; font-weight: 700; }
     @media (max-width: 660px) { .blog-grid { grid-template-columns: 1fr; } }
@@ -42,16 +42,15 @@
           </div>
         </a>
       </article>
-      <article>
-        <a class="blog-card" href="/blog/nederland-verliest-drie-kwikstaarten">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Dutch_tension_mounts_%284787381436%29.jpg" width="750" height="498" alt="Gespannen Oranjesupporters tijdens de WK-finale van 2010">
-          <div class="blog-card-body">
-            <h2>Nederland verliest drie kwikstaarten in blessuretijd</h2>
-            <p>Zestien jaar na de goal van Iniesta moet Nederland opnieuw drie vinkjes incasseren. Dutch Birding en de Nederlandse Ornithologische Unie stappen op 1 januari 2027 over op AviList.</p>
-            <span class="blog-card-cta" aria-hidden="true">Lees het artikel →</span>
-          </div>
-        </a>
-        <p class="blog-photo-credit">Foto <a href="https://commons.wikimedia.org/wiki/File:Dutch_tension_mounts_(4787381436).jpg">Martin Thomas</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · bijgesneden voor de kaart.</p>
+      <article class="blog-card">
+        <div class="blog-card-embed">
+          <a id='Q7eQiXuhTgFey3zRDoyWlQ' class='gie-single' href='https://www.gettyimages.com/detail/71294709' target='_blank' rel='noopener noreferrer' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Q7eQiXuhTgFey3zRDoyWlQ',sig:'8yPAkWkOd3WfGDuF7RSz_AtKh0Ax9KN0TxNpX8w2FV0=',w:'396px',h:'594px',items:'71294709',caption: true ,tld:'com',is360: false })});</script><script src='https://embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+        </div>
+        <div class="blog-card-body">
+          <h2><a href="/blog/nederland-verliest-drie-kwikstaarten">Nederland verliest drie kwikstaarten in blessuretijd</a></h2>
+          <p>Zestien jaar na de goal van Iniesta moet Nederland opnieuw drie vinkjes incasseren. Dutch Birding en de Nederlandse Ornithologische Unie stappen op 1 januari 2027 over op AviList.</p>
+          <a class="blog-card-cta" href="/blog/nederland-verliest-drie-kwikstaarten">Lees het artikel →</a>
+        </div>
       </article>
     </div>
   </main>
