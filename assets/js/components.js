@@ -1,21 +1,37 @@
+const isFrench = document.documentElement.lang.startsWith("fr");
+const translate = (nl, fr) => isFrench ? fr : nl;
+const localPath = (path) => isFrench ? "/fr" + path : path;
+const languageLink = (language, name) => {
+  const alternate = document.querySelector(`link[rel="alternate"][hreflang="${language}"]`);
+  const url = new URL(alternate?.href || (language === "fr-BE" ? "/fr/" : "/"), location.origin);
+  const href = url.pathname + (alternate ? location.hash : "");
+  const current = isFrench === (language === "fr-BE") ? ' aria-current="true"' : "";
+  return `<a href="${href}" lang="${language}" hreflang="${language}" aria-label="${name}"${current}>${language.slice(0, 2).toUpperCase()}</a>`;
+};
+
 const headerHTML = `
-<a class="skip-link" href="#main-content">Ga naar inhoud</a>
+<a class="skip-link" href="#main-content">${translate("Ga naar inhoud", "Aller au contenu")}</a>
 <header class="site-header">
   <div class="container nav-wrap">
 
-    <a class="brand" href="/">
+    <a class="brand" href="${localPath("/")}">
       <img class="brand-icon" src="/favicon.png" alt="Dagje in de Frituur">
       <span>
         <strong>Dagje in de Frituur</strong>
-        <small>Belgische natuur- & frituurbeleving</small>
+        <small>${translate("Belgische natuur- & frituurbeleving", "Nature et friteries en Belgique")}</small>
       </span>
     </a>
+
+    <nav class="language-switch" aria-label="${translate("Taal", "Langue")}">
+      ${languageLink("nl-BE", "Nederlands")}
+      ${languageLink("fr-BE", "Français")}
+    </nav>
 
     <button
       class="nav-toggle"
       aria-expanded="false"
       aria-controls="main-nav"
-      aria-label="Menu openen"
+      aria-label="${translate("Menu openen", "Ouvrir le menu")}"
     >
       <span></span>
       <span></span>
@@ -25,14 +41,14 @@ const headerHTML = `
     <nav
       id="main-nav"
       class="main-nav"
-      aria-label="Hoofdnavigatie"
+      aria-label="${translate("Hoofdnavigatie", "Navigation principale")}"
     >
-      <a href="/">Home</a>
-      <a href="/#excursies">Excursies</a>
-      <a href="/gidsen">Gidsen</a>
-      <a href="/blog">Blog</a>
-      <a href="/#werkwijze">Werkwijze</a>
-      <a href="/#over">Over ons</a>
+      <a href="${localPath("/")}">${translate("Home", "Accueil")}</a>
+      <a href="${localPath("/#excursies")}">${translate("Excursies", "Excursions")}</a>
+      <a href="${localPath("/gidsen")}">${translate("Gidsen", "Guides")}</a>
+      <a href="${localPath("/blog")}">Blog</a>
+      <a href="${localPath("/#werkwijze")}">${translate("Werkwijze", "Notre méthode")}</a>
+      <a href="${localPath("/#over")}">${translate("Over ons", "À propos")}</a>
     </nav>
 
   </div>
@@ -47,13 +63,13 @@ const footerHTML = `
 
     <div class="footer-contact">
 
-      <h2>ADRES & CONTACT</h2>
+      <h2>${translate("ADRES & CONTACT", "ADRESSE ET CONTACT")}</h2>
 
       <p>
         <strong>Dagje in de Frituur</strong><br>
         Pieter Vanderdoncktdoorgang 69<br>
-        9000 Gent<br>
-        België
+        ${translate("9000 Gent", "9000 Gand")}<br>
+${translate("België", "Belgique")}
       </p>
 
       <p>
@@ -69,13 +85,12 @@ const footerHTML = `
     target="_blank"
     rel="noopener noreferrer"
   >
-    Download onze Algemene Voorwaarden
+    ${translate("Download onze Algemene Voorwaarden", "Télécharger nos conditions générales")}
   </a>
 </p>
 
       <p class="footer-disclaimer">
-        Dagje in de Frituur is een onafhankelijk parodieproject over
-        vogels, natuurgebieden, frieten en de Belgische frituurcultuur.
+        ${translate("Dagje in de Frituur is een onafhankelijk parodieproject over vogels, natuurgebieden, frieten en de Belgische frituurcultuur.", "Dagje in de Frituur est un projet parodique indépendant consacré aux oiseaux, aux réserves naturelles, aux frites et à la culture des friteries belges.")}
       </p>
 
     </div>
@@ -83,15 +98,15 @@ const footerHTML = `
 
     <div class="footer-online">
 
-      <h2>VIND ONS ONLINE</h2>
+      <h2>${translate("VIND ONS ONLINE", "RETROUVEZ-NOUS EN LIGNE")}</h2>
 
       <div class="social-links">
 
        <a
   href="https://www.facebook.com/birdingbelgium/"
   class="social-button"
-  aria-label="Bezoek Birding Belgium op Facebook"
-  title="Birding Belgium op Facebook"
+  aria-label="${translate("Bezoek Birding Belgium op Facebook", "Retrouver Birding Belgium sur Facebook")}"
+  title="${translate("Birding Belgium op Facebook", "Birding Belgium sur Facebook")}"
   target="_blank"
   rel="noopener noreferrer"
 >
@@ -124,10 +139,10 @@ const footerHTML = `
 
 
   <div class="container footer-bottom">
-    <a href="/fotocredits">Fotocredits</a>
+    <a href="${localPath("/fotocredits")}">${translate("Fotocredits", "Crédits photos")}</a>
 
     <span>
-      © <span data-year></span> Dagje in de Frituur | Ontwikkeld door een dorstige AI met een bedenkelijke ecologische voetafdruk.
+      © <span data-year></span> Dagje in de Frituur | ${translate("Ontwikkeld door een dorstige AI met een bedenkelijke ecologische voetafdruk.", "Développé par une IA assoiffée à l’empreinte écologique douteuse.")}
     </span>
 
    

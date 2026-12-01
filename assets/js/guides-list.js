@@ -9,7 +9,7 @@
         <h2>${esc(g.name)}</h2>
         <div class="guide-specialty">${esc(g.specialty)}</div>
         <p>${esc(g.tagline)}</p>
-        <a href="${esc(g.href)}" class="guide-button" aria-label="Bekijk meer over ${esc(g.name)}">Bekijk meer</a>
+        <a href="${esc(g.href)}" class="guide-button" aria-label="${translate("Bekijk meer over", "En savoir plus sur")} ${esc(g.name)}">${translate("Bekijk meer", "En savoir plus")}</a>
       </div>
     </article>`).join("");
 })();

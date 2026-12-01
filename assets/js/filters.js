@@ -16,7 +16,7 @@ const initExcursionFilters = () => {
 
   function applyExcursionFilters() {
 
-    const search = (filterSearch?.value || "").trim().toLocaleLowerCase("nl");
+    const search = (filterSearch?.value || "").trim().toLocaleLowerCase(document.documentElement.lang);
     const province = filterProvince?.value || "";
     const duration = filterDuration?.value || "";
     const guide = filterGuide?.value || "";
@@ -85,17 +85,17 @@ const initExcursionFilters = () => {
       if (visibleCount === 0) {
 
         resultCount.textContent =
-          "Geen excursies gevonden. Probeer één of meerdere filters te wissen.";
+          translate("Geen excursies gevonden. Probeer één of meerdere filters te wissen.", "Aucune excursion trouvée. Essayez d’effacer un ou plusieurs filtres.");
 
       } else if (visibleCount === 1) {
 
         resultCount.textContent =
-          "1 excursie gevonden";
+          translate("1 excursie gevonden", "1 excursion trouvée");
 
       } else {
 
         resultCount.textContent =
-          `${visibleCount} excursies gevonden`;
+          translate(`${visibleCount} excursies gevonden`, `${visibleCount} excursions trouvées`);
 
       }
 

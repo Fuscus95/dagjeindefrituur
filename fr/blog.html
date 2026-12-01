@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Dagje in de Frituur</title>
+  <meta name="description" content="Articles ornithologiques satiriques de Dagje in de Frituur.">
+  <link rel="canonical" href="https://dagjeindefrituur.be/fr/blog">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/css/style.css?v=languages">
+  <style>
+    .blog-content { padding-block: clamp(2rem, 5vw, 4rem) 5rem; }
+    .blog-content h1 { margin: 0 0 1.5rem; font-size: clamp(2.75rem, 6vw, 4.5rem); }
+    .blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); }
+    .blog-grid > article { display: flex; flex-direction: column; }
+    .blog-card-embed { display: grid; justify-items: center; padding: .5rem; background: #e8e4da; }
+    .blog-card-embed iframe { max-width: 100%; }
+    .blog-card { display: flex; flex-direction: column; flex: 1; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); color: inherit; text-decoration: none; box-shadow: 0 8px 22px rgb(34 44 31 / 8%); }
+    .blog-card:hover, .blog-card:focus-visible { border-color: var(--orange); }
+    .blog-card:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .blog-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #e8e4da; }
+    .blog-card-body { display: flex; flex: 1; flex-direction: column; gap: .75rem; padding: clamp(1rem, 2.5vw, 1.6rem); }
+    .blog-card h2 { margin: 0; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; }
+    .blog-card:hover h2, .blog-card h2 a:focus-visible { text-decoration: underline; text-underline-offset: .15em; }
+    .blog-card p { margin: 0; line-height: 1.55; }
+    .blog-card-cta { margin-top: auto; font-weight: 700; }
+    @media (max-width: 660px) { .blog-grid { grid-template-columns: 1fr; } }
+  </style>
+
+  <link rel="alternate" hreflang="nl-BE" href="https://dagjeindefrituur.be/blog">
+  <link rel="alternate" hreflang="fr-BE" href="https://dagjeindefrituur.be/fr/blog">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content" class="container blog-content">
+    <h1>Blog</h1>
+    <div class="blog-grid">
+      <article>
+        <a class="blog-card" href="/fr/blog/brbc-webdesign">
+          <img src="/assets/img/blog/brbc-home.webp" alt="">
+          <div class="blog-card-body">
+            <h2>Un adolescent perd la vue après avoir consulté le site du BRBC</h2>
+            <p>Il voulait savoir à quel point la Grive dorée était rare. Il s’est retrouvé nez à nez avec jQuery 1.7.1.</p>
+            <span class="blog-card-cta" aria-hidden="true">Lire l’article</span>
+          </div>
+        </a>
+      </article>
+      <article>
+        <a class="blog-card" href="/fr/blog/kleine-pijlstormvogel">
+          <img src="/assets/img/blog/kleine-pijlstormvogel.webp" alt="">
+          <div class="blog-card-body">
+            <h2>Dagje in de Frituur exige le retrait du Puffin de Barolo</h2>
+            <p>Les manifestants ont semé le chaos à Bruxelles et exigent une réforme en profondeur de la liste belge.</p>
+            <span class="blog-card-cta" aria-hidden="true">Lire l’article →</span>
+          </div>
+        </a>
+      </article>
+      <article class="blog-card">
+        <div class="blog-card-embed">
+          <a id='Q7eQiXuhTgFey3zRDoyWlQ' class='gie-single' href='https://www.gettyimages.com/detail/71294709' target='_blank' rel='noopener noreferrer' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Image intégrée de Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Q7eQiXuhTgFey3zRDoyWlQ',sig:'8yPAkWkOd3WfGDuF7RSz_AtKh0Ax9KN0TxNpX8w2FV0=',w:'396px',h:'594px',items:'71294709',caption: true ,tld:'com',is360: false })});</script><script src='https://embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+        </div>
+        <div class="blog-card-body">
+          <h2><a href="/fr/blog/nederland-verliest-drie-kwikstaarten">Les Pays-Bas perdent trois bergeronnettes dans le temps additionnel</a></h2>
+          <p>Seize ans après le but d’Iniesta, les Pays-Bas encaissent à nouveau trois coups. Dutch Birding et la Nederlandse Ornithologische Unie passent à AviList le 1ᵉʳ janvier 2027.</p>
+          <a class="blog-card-cta" href="/fr/blog/nederland-verliest-drie-kwikstaarten">Lire l’article →</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="/assets/js/components.js?v=languages"></script>
+  <script src="/assets/js/script.js?v=languages"></script>
+</body>
+</html>
