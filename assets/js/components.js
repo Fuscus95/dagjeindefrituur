@@ -30,7 +30,6 @@ const headerHTML = `
       <a href="/">Home</a>
       <a href="/#excursies">Excursies</a>
       <a href="/gidsen">Gidsen</a>
-      <a href="/reisverslagen">Reisverslagen</a>
       <a href="/blog/nederland-verliest-drie-kwikstaarten">Blog</a>
       <a href="/#werkwijze">Werkwijze</a>
       <a href="/#over">Over ons</a>
