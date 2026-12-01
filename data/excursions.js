@@ -35,7 +35,7 @@ window.EXCURSIONS = [
       contentBlocks: [
         {
           type: "heading",
-          text: "Vogelkijken en frituren rond Zeebrugge",
+          text: "Vogelkijken aan de Belgische Oostkust rond Zeebrugge",
           first: true
         },
         {
@@ -84,12 +84,15 @@ window.EXCURSIONS = [
       ],
 
       practical: [
+        ["Vertrekregio", "Zeebrugge"],
         ["Afstand", "ca. 38 km"],
         ["Niveau", "Gemakkelijk, emotioneel wisselend"],
         ["Stops", "Vogelkijkgebieden + resterende frituren"],
         ["Inbegrepen", "1 vlezeke"],
         ["Beste periode", "Najaar, liefst tijdens een twitch"]
       ],
+
+      related: [{ href: "/excursies/linkeroever", label: "Vogelkijken in de haven en polders op Linkeroever" }],
 
       routeHeading: "Vogel- en frituurroute langs de Belgische Oostkust",
 
